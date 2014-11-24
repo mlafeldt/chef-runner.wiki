@@ -36,3 +36,5 @@ you need to pass project-specific options like host or machine name:
 ```vim
 :nnoremap <leader>r :w\|!chef-runner -F min -l warn -H example.local %<cr>
 ```
+
+[leader key]: http://usevim.com/2012/07/20/vim101-leader/
