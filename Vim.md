@@ -18,7 +18,7 @@ a recipe in Vim:
 $ vim recipes/default.rb
 ```
 
-Now whenever you type `<leader>r` (your [leader key] then `r`), chef-runner will
+Now whenever you type `<leader>r` (your leader key then `r`), chef-runner will
 run the *current* recipe on the target machine, giving you fast feedback on
 local code changes. (As a bonus, the mapping will also save the file for you.)
 
@@ -36,5 +36,3 @@ you need to pass project-specific options like host or machine name:
 ```vim
 :nnoremap <leader>r :w\|!chef-runner -F min -l warn -H example.local %<cr>
 ```
-
-[leader key]: http://usevim.com/2012/07/20/vim101-leader/
