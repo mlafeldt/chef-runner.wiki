@@ -13,6 +13,6 @@ Example:
     $ kitchen converge default-ubuntu-1404
     $ chef-runner -K default-ubuntu-1404 ...
 
-Or, with the partial name:
+Or, with a partial instance name:
 
     $ chef-runner -K ubuntu ...
