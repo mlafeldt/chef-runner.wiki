@@ -1,7 +1,0 @@
-* [[Command Line Reference]]
-* [[Running Chef Recipes]]
-* [[Vagrant]]
-* [[Test Kitchen]]
-* [[SSH]]
-* [[Installing Chef]]
-* Use with [[Vim]]
