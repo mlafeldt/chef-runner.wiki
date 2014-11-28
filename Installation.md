@@ -29,7 +29,6 @@ For example, here are the relevant lines from my `~/.bashrc` file:
     export GOROOT="$(go env GOROOT)"
     export PATH="$GOPATH/bin:$GOROOT/bin:$PATH"
 
-
 [pre-built binaries]: https://github.com/mlafeldt/chef-runner/releases/latest
 [Go]: http://golang.org/doc/install
 [Homebrew]: http://brew.sh/

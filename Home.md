@@ -14,3 +14,4 @@ Read more about various topics:
 * [[Command Line Reference]]
 * [[Installing Chef]]
 * Use with [[Vim]]
+* More [[Tips]]
