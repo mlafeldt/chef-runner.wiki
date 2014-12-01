@@ -1,3 +1,13 @@
+### Requirements
+
+To use chef-runner, you need the following software:
+
+* [ssh] command-line tool
+* [rsync] command-line tool
+
+When using chef-runner with [[Vagrant]] or [[Test Kitchen]], make sure you have
+a recent version of both tools installed.
+
 ### Download
 
 There are [pre-built binaries] of chef-runner for Mac OS X, Linux, Windows,
@@ -29,6 +39,8 @@ For example, here are the relevant lines from my `~/.bashrc` file:
     export GOROOT="$(go env GOROOT)"
     export PATH="$GOPATH/bin:$GOROOT/bin:$PATH"
 
+[ssh]: http://www.openssh.com/
+[rsync]: http://rsync.samba.org/
 [pre-built binaries]: https://github.com/mlafeldt/chef-runner/releases/latest
 [Go]: http://golang.org/doc/install
 [Homebrew]: http://brew.sh/
