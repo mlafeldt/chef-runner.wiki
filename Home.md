@@ -1,7 +1,13 @@
-chef-runner is a tool that speeds up your Chef development and testing workflow.
+chef-runner is the fastest way to run Chef cookbooks.
 
-chef-runner tries hard to provision a machine as fast as possible. It thereby
-allows you to change infrastructure code and get *immediate feedback*.
+The goal of chef-runner is to speed up your Chef development and testing
+workflow by allowing you to change infrastructure code and get *immediate
+feedback*.
+
+chef-runner was originally developed as a fast alternative to the painfully slow
+`vagrant provision`. The tool has since evolved and can now be used to rapidly
+provision not only local Vagrant machines but also remote hosts like EC2
+instances.
 
 ### Getting Started
 
