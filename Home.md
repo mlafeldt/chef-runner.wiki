@@ -11,13 +11,13 @@ instances.
 
 ### Getting Started
 
-1. [[Installation]]
-2. [[Running Chef Recipes]]
+1. [[Installing|Installation]] chef-runner
+2. [[Running Chef recipes]]
 3. Use with [[Vagrant]], [[Test Kitchen]], and [[SSH]]
 
 Read more about various topics:
 
 * [[Command Line Reference]]
 * [[Installing Chef]]
-* [[Use with Vim|Vim]]
+* Use with [[Vim]]
 * [[More Tips|Tips]]
