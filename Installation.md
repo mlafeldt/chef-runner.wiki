@@ -24,7 +24,7 @@ If you're on Mac OS X, the easiest way to get chef-runner is via [Homebrew]:
 
 ### Source build
 
-First, make sure you have [Go] version 1.2 or higher.
+First, make sure you have a recent [Go] version installed.
 
 This single line will download, compile, and install the `chef-runner`
 command-line tool:
