@@ -8,7 +8,7 @@ chef-runner can be used on the following operating systems:
 * FreeBSD
 * OpenBSD
 
-For chef-runner to work, you also need these additional tools:
+For chef-runner to work, you also need to install two additional tools:
 
 * [ssh] command-line tool
 * [rsync] command-line tool
