@@ -1,12 +1,19 @@
-### Requirements
+### System requirements
 
-To use chef-runner, you need the following software:
+chef-runner can be used on the following operating systems:
+
+* Mac OS X
+* Linux
+* Windows
+* FreeBSD
+* OpenBSD
+
+For chef-runner to work, you also need these additional tools:
 
 * [ssh] command-line tool
 * [rsync] command-line tool
 
-When using chef-runner with [[Vagrant]] or [[Test Kitchen]], make sure you have
-a recent version of both tools installed.
+When using chef-runner with [[Vagrant]] or [[Test Kitchen]], make sure you have a recent version of both tools installed.
 
 ### Download
 
