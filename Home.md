@@ -18,6 +18,7 @@ instances.
 Read more about various topics:
 
 * [[Command Line Reference]]
+* [[Cookbook Dependencies]]
 * [[Installing Chef]]
 * Use with [[Vim]]
 * [[More Tips|Tips]]
