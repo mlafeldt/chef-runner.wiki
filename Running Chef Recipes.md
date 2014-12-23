@@ -1,11 +1,3 @@
-### Requirements
-
-The directory you execute chef-runner from must either:
-
-* Include a `Berksfile` so that cookbooks are managed by [Berkshelf]
-* Include a `Cheffile` so that cookbooks are managed [Librarian-Chef]
-* Be a cookbook with a `metadata.rb` file that defines the cookbook's name
-
 ### Recipe Syntax
 
 chef-runner executes one or more recipes you pass on the command line, in the
@@ -54,6 +46,3 @@ You can also configure both output format and log level of Chef:
 Last but not least, here is how to enable debug messages:
 
     $ CHEF_RUNNER_LOG=debug chef-runner ...
-
-[Berkshelf]: http://berkshelf.com/
-[Librarian-Chef]: https://github.com/applicationsonline/librarian-chef
