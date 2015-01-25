@@ -24,9 +24,18 @@ $ brew tap mlafeldt/formulas
 $ brew install chef-runner
 ```
 
-### Ubuntu 14.04 LTS
+### Ubuntu & Debian
 
-On Ubuntu, you can install chef-runner from a [Debian package](https://packagecloud.io/mlafeldt/chef-runner?filter=debs).
+On Debian-based systems, you can install chef-runner from a [Debian package](https://packagecloud.io/mlafeldt/chef-runner?filter=debs).
+
+The following distributions are supported:
+
+* Ubuntu Precise (12.04 LTS)
+* Ubuntu Trusty (14.04 LTS)
+* Ubuntu Utopic (14.10)
+* Debian Squeeze
+* Debian Wheezy
+* Debian Jessie
 
 All packages are hosted on PackageCloud, which supports [multiple installation methods](https://packagecloud.io/mlafeldt/chef-runner/install).
 
