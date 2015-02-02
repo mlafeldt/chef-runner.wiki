@@ -37,7 +37,13 @@ The following distributions are supported:
 * Debian Wheezy
 * Debian Jessie
 
-All packages are hosted on PackageCloud, which supports [multiple installation methods](https://packagecloud.io/mlafeldt/chef-runner/install).
+Those packages are hosted on PackageCloud, which supports [multiple installation methods](https://packagecloud.io/mlafeldt/chef-runner/install).
+
+### CentOS 6 & 7
+
+We also provide [RPM packages](https://packagecloud.io/mlafeldt/chef-runner?filter=rpms) to easily install chef-runner on CentOS.
+
+Those packages are hosted on PackageCloud, which supports [multiple installation methods](https://packagecloud.io/mlafeldt/chef-runner/install).
 
 ### Download binaries
 
