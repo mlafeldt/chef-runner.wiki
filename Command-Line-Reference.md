@@ -6,6 +6,7 @@ Usage: chef-runner [options] [--] [<recipe>...]
   -H, --host <name>            Name of host reachable over SSH
   -M, --machine <name>         Name or UUID of Vagrant virtual machine
   -K, --kitchen <name>         Name of Test Kitchen instance
+  -L, --local                  Provision host system
 
   --ssh <option>               Add OpenSSH option as specified in ssh_config(5)
   --rsync <option>             Add Rsync option as listed in rsync(1)
@@ -21,7 +22,7 @@ Usage: chef-runner [options] [--] [<recipe>...]
                                default: info
   -j, --json-attributes <file> Load attributes from a JSON file
 
-  --sudo=false                 Do not run commands with sudo (true by default)
+  --sudo=false                 Do not run commands with sudo (enabled by default)
   --color=false                Disable colorized output (enabled by default)
 
   -h, --help                   Show help text
